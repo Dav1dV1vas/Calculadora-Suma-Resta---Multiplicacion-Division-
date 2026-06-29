@@ -1,0 +1,93 @@
+.main-container {
+    -fx-background-image: url("/img/monte_fushi_blur.png");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+    -fx-font-family: "Comic Sans MS", "Cooper Black", "Arial Black", sans-serif;
+}
+
+/* Título principal estilo caricatura */
+.title-label {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+    -fx-letter-spacing: 2px;
+    -fx-effect: dropshadow(gaussian, #ff9800, 4, 0.8, 3, 3);
+}
+
+/* Tarjeta central */
+.calculator-card {
+    -fx-background-color: rgba(255, 255, 255, 0.82);
+    -fx-background-radius: 25px;
+    -fx-border-color: #000000;
+    -fx-border-width: 3px;
+    -fx-border-radius: 25px;
+    -fx-padding: 32px;
+    -fx-min-width: 380px;
+    -fx-max-width: 380px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 20, 0.4, 0, 8);
+}
+
+/* Campos de texto */
+.input-field {
+    -fx-pref-width: 290px;
+    -fx-pref-height: 45px;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 18px;
+    -fx-border-radius: 18px;
+    -fx-border-color: #000000;
+    -fx-border-width: 3px;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+    -fx-prompt-text-fill: #4b5563;
+    -fx-padding: 0 14px;
+    -fx-effect: dropshadow(gaussian, #ff9800, 2, 0.6, 2, 2);
+}
+
+.input-field:focused {
+    -fx-border-color: #000000;
+    -fx-background-color: #fff8dc;
+    -fx-effect: dropshadow(gaussian, #ff9800, 8, 0.7, 0, 0);
+}
+
+/* Botón de suma */
+.sum-button {
+    -fx-pref-width: 290px;
+    -fx-pref-height: 40px;
+    -fx-background-color: #AFFF00;
+    -fx-background-radius: 22px;
+    -fx-border-radius: 22px;
+    -fx-border-color: #000000;
+    -fx-border-width: 3px;
+    -fx-text-fill: #1f1f1f;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, #000000, 2, 0.7, 4, 4);
+}
+
+.sum-button:hover {
+    -fx-background-color: #95C9A9;
+}
+.sum-button:pressed {
+    -fx-background-color: #f59e0b;
+    -fx-translate-y: 3px;
+    -fx-effect: dropshadow(gaussian, #000000, 1, 0.5, 1, 1);
+}
+
+/* Resultado correcto */
+.result-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+    -fx-effect: dropshadow(gaussian, #ff9800, 3, 0.8, 2, 2);
+}
+
+/* Mensaje de error */
+.error-label {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+    -fx-effect: dropshadow(gaussian, #ff0000, 4, 0.8, 2, 2);
+}
